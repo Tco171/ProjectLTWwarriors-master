@@ -23,5 +23,7 @@ namespace ProjectLTWwarriors.Models
         public List<string> Colors { get; set; } = new List<string>();
 
         public List<string> ImageUrls { get; set; } = new List<string>();
+
+        
     }
 }

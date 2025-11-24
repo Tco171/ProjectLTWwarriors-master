@@ -216,7 +216,7 @@ namespace ProjectLTWwarriors.Controllers
             var tainghe_loa = _db.Products
                             .Include(p => p.ProductImages)
                             .Where(p => p.Status == "active" && // chỉ lấy những sản phẩm còn active
-                                        p.Categories.Name == "TaiNghe_Loa") //lấy sản phẩm TaINghe_Loa trong catagory
+                                        p.Categories.Name == "Tai Nghe, Loa") //lấy sản phẩm TaINghe_Loa trong catagory
                             .ToList();
 
             return View(tainghe_loa);   // truyền list sản phẩm qua View
@@ -231,7 +231,7 @@ namespace ProjectLTWwarriors.Controllers
             var phukien = _db.Products
                             .Include(p => p.ProductImages)
                             .Where(p => p.Status == "active" && // chỉ lấy những sản phẩm còn active
-                                        p.Categories.Name == "PhuKien") //lấy sản phẩm PhuKien trong catagory
+                                        p.Categories.Name == "Phụ Kiện") //lấy sản phẩm PhuKien trong catagory
                             .ToList();
 
             return View(phukien);   // truyền list sản phẩm qua View
@@ -350,6 +350,7 @@ namespace ProjectLTWwarriors.Controllers
        
         public ActionResult ProductDetail(int? id)
         {
+
 
             if (id == null)
                 return RedirectToAction("Index"); // hoặc trả về view thông báo lỗi

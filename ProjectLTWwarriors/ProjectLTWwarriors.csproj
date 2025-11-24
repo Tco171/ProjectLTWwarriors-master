@@ -222,6 +222,7 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Content\Doisanpham.css" />
     <Content Include="Content\Footer.css" />
     <Content Include="Content\GioHangCoSanPham.css" />
     <Content Include="Content\GioHangTrong.css" />
@@ -321,6 +322,7 @@
     <Content Include="Areas\Admin\Views\Products\PVCreateEditProduct.cshtml" />
     <Content Include="Areas\Admin\Views\Products\PVListProduct.cshtml" />
     <None Include="Scripts\jquery-3.7.0.intellisense.js" />
+    <Content Include="Scripts\Doisanpham.js" />
     <Content Include="Scripts\jquery-3.7.0.js" />
     <Content Include="Scripts\jquery-3.7.0.min.js" />
     <Content Include="Scripts\jquery-3.7.0.slim.js" />
@@ -367,6 +369,7 @@
     <Content Include="Views\Home\LichSuMuaHang.cshtml" />
     <Content Include="Views\Home\ChiTietDonHang.cshtml" />
     <Content Include="Views\Home\_PVNewProduct.cshtml" />
+    <Content Include="Views\Home\_PVSlider.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="All_Images\iPad\11%28A16%295G\" />

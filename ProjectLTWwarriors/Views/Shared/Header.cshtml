@@ -22,7 +22,7 @@
                 <li><a href="/Home/Mac" class="NavText">Mac</a></li>
                 <li><a href="/Home/iPad" class="NavText">iPad</a></li>
                 <li><a href="/Home/Watch" class="NavText">Watch</a></li>
-                <li><a href="/Home/TaiNghe_Loa" class="NavText">Tai nghe</a></li>
+                <li><a href="/Home/TaiNghe_Loa" class="NavText">Tai nghe, Loa</a></li>
                 <li><a href="/Home/PhuKien" class="NavText">Phụ kiện</a></li>
             </ul>
         </nav>
@@ -42,16 +42,33 @@
         <div class="gio-hang">
             <a href="@Url.Action("XemGioHang","Home")" class="nav-link">
                 <i class="fas fa-shopping-cart cart-icon"></i>
-                <span id="cart-count" class="badge bg-danger">5</span>
+                <span id="cart-count" class="badge bg-danger">0</span>
+            </a>
+        </div>
+
+        <div class="lich-su">
+            <a href="@Url.Action("LichSuMuaHang","Home")">
+                <i class="fa fa-calendar cart-icon" aria-hidden="true"></i>
             </a>
         </div>
 
         <!-- USER / LOGIN -->
-        <div class="user-box">
-            <i class="fa-regular fa-circle-user cart-icon"></i>
-            <span class="user-name">Ngô Thuật</span>
-            <a href="@Url.Action("Logout", "Home")" class="logout-link">Đăng xuất</a>
-        </div>
+        @if (currentUser != null)
+        {
+            <div class="user-box">
+                <i class="fa-regular fa-circle-user cart-icon"></i>
+                <span class="user-name">@currentUser.FullName</span>
+                <a href="@Url.Action("Logout", "Home")" class="logout-link">Đăng xuất</a>
+            </div>
+        }
+        else
+        {
+            <div>
+                <a href="@Url.Action("SignIn","Home")">
+                    <i class="fa-regular fa-circle-user cart-icon"></i>
+                </a>
+            </div>
+        }
     </div>
 
     <style>
@@ -114,12 +131,13 @@
         }
     </style>
 
-    <script>
-        function toggleMenu() {
-            var ul = document.querySelector('.Nav ul');
-            if (ul) {
-                ul.classList.toggle('show');
-            }
-        }
-    </script>
 </header>
+
+<script>
+    function toggleMenu() {
+        var ul = document.querySelector('.Nav ul');
+        if (ul) {
+            ul.classList.toggle('show');
+        }
+    }
+</script>
